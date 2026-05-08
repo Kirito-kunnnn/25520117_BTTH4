@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1778206507 source:c:\msys64\mingw64\lab4bai3\src\ctime.cpp
+	"CTime.h"
+
+1778206507 c:\msys64\mingw64\lab4bai3\include\ctime.h
+	<iostream>
+
+1778206507 source:c:\msys64\mingw64\lab4bai3\main.cpp
+	"CTime.h"
+	<iostream>
+	<thread>
+	<chrono>
+

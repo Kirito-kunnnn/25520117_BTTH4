@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1778210900 source:c:\msys64\mingw64\lab4bai7\main.cpp
+	<iostream>
+	"CMatrix.h"
+	"CVector.h"
+
+1778210900 c:\msys64\mingw64\lab4bai7\include\cmatrix.h
+	"CVector.h"
+
+1778211178 c:\msys64\mingw64\lab4bai7\include\cvector.h
+
+1778210900 source:c:\msys64\mingw64\lab4bai7\src\cmatrix.cpp
+	"CMatrix.h"
+	<iostream>
+
+1778211178 source:c:\msys64\mingw64\lab4bai7\src\cvector.cpp
+	"CVector.h"
+	<iostream>
+

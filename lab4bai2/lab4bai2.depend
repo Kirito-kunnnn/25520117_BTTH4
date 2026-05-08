@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1778204286 source:c:\msys64\mingw64\lab4bai2\main.cpp
+	"PhanSo.h"
+
+1778204286 c:\msys64\mingw64\lab4bai2\include\phanso.h
+	<iostream>
+
+1778204286 source:c:\msys64\mingw64\lab4bai2\src\phanso.cpp
+	"PhanSo.h"
+	<cmath>
+

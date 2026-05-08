@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1778210427 source:c:\msys64\mingw64\lab4bai6\main.cpp
+	<iostream>
+	"CVector.h"
+
+1778210427 c:\msys64\mingw64\lab4bai6\include\cvector.h
+
+1778210427 source:c:\msys64\mingw64\lab4bai6\src\cvector.cpp
+	"CVector.h"
+	<iostream>
+	<cmath>
+

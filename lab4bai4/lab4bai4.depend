@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1778208104 source:c:\msys64\mingw64\lab4bai4\main.cpp
+	"CDate.h"
+	<iostream>
+
+1778208104 c:\msys64\mingw64\lab4bai4\include\cdate.h
+	<iostream>
+
+1778208104 source:c:\msys64\mingw64\lab4bai4\src\cdate.cpp
+	"CDate.h"
+

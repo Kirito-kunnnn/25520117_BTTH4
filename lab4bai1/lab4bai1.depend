@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1778203840 source:c:\msys64\mingw64\lab4bai1\main.cpp
+	"SoPhuc.h"
+
+1778203398 c:\msys64\mingw64\lab4bai1\include\sophuc.h
+	<iostream>
+
+1778203841 source:c:\msys64\mingw64\lab4bai1\src\sophuc.cpp
+	"SoPhuc.h"
+

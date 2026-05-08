@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1778208803 source:c:\msys64\mingw64\lab4bai5\main.cpp
+	<iostream>
+	"DaThuc.h"
+
+1778208803 c:\msys64\mingw64\lab4bai5\include\dathuc.h
+
+1778208803 source:c:\msys64\mingw64\lab4bai5\src\dathuc.cpp
+	"DaThuc.h"
+	<iostream>
+	<cmath>
+
